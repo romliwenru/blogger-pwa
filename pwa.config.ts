@@ -3,9 +3,9 @@ import { defineConfig } from '@/types/config';
 export default defineConfig({
   manifest: {
     id: '/',
-    name: 'My Blog',
-    short_name: 'My Blog',
-    description: 'My blog description goes here...',
+    name: 'STAR',
+    short_name: 'STAR',
+    description: 'Sekolah Takhassus AL Quran',
     dir: 'auto',
     lang: 'en-US',
     background_color: '#fff',
@@ -17,16 +17,10 @@ export default defineConfig({
     prefer_related_applications: false,
     shortcuts: [
       {
-        name: 'Shortcut 1',
-        short_name: 'Shortcut 1',
-        description: 'Shortcut 1 description goes here...',
-        url: '/search/label/shortcut-1?utm_source=homescreen',
-      },
-      {
-        name: 'Shortcut 2',
-        short_name: 'Shortcut 2',
-        description: 'Shortcut 2 description goes here...',
-        url: '/search/label/shortcut-2?utm_source=homescreen',
+        name: 'STAR',
+        short_name: 'STAR',
+        description: 'Sekolah Takhassus Al Quran',
+        url: 'https://www.pondokperak.eu.org/',
       },
     ],
   },
@@ -43,5 +37,5 @@ export default defineConfig({
   },
 
   // Please replace with your blog url if you are using CDN (JsDelivr)
-  origin: 'https://blogger-pwa.blogspot.com',
+  origin: 'https://www.pondokperak.eu.org/',
 });
